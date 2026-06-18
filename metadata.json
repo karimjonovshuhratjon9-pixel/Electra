@@ -1,0 +1,6 @@
+{
+  "name": "Elektronika va Robotlar Dokoni",
+  "description": "Noutbuklar, telefonlar, klaviaturalar, mishkalar, planshetlar va aqlli robotlar sotiladigan yirik internet do'kon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
